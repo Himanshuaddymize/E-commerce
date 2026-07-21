@@ -35,32 +35,183 @@ if (isset($_POST['reset_password'])) {
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Forgot Password</title>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Forgot Password | ShopVerse</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<link rel="stylesheet" href="../assets/css/auth.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
 <body>
 
-<h1>Forgot Password</h1>
+<div class="login-container">
 
-<form method="POST">
+    <!-- Left Side -->
+    <div class="login-left">
 
-    <label>Email</label><br>
-    <input type="email" name="email" required><br><br>
+        <h1>
+            <i class="fa-solid fa-shield-halved"></i>
+            ShopVerse
+        </h1>
 
-    <label>New Password</label><br>
-    <input type="password" name="new_password" required><br><br>
+        <h2>Reset Password</h2>
 
-    <label>Confirm Password</label><br>
-    <input type="password" name="confirm_password" required><br><br>
+        <p>
+            Forgot your password? No worries.
+            Enter your registered email and create
+            a new secure password to continue shopping.
+        </p>
 
-    <button type="submit" name="reset_password">
-        Reset Password
-    </button>
+        <div class="features">
 
-</form>
+            <div class="feature-item">
+                <i class="fa-solid fa-lock"></i>
+                <span>Strong Password Protection</span>
+            </div>
 
-<br>
+            <div class="feature-item">
+                <i class="fa-solid fa-shield"></i>
+                <span>100% Secure Account</span>
+            </div>
 
-<a href="login.php">Back to Login</a>
+            <div class="feature-item">
+                <i class="fa-solid fa-user-check"></i>
+                <span>Quick Account Recovery</span>
+            </div>
+
+            <div class="feature-item">
+                <i class="fa-solid fa-headset"></i>
+                <span>24×7 Customer Support</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="login-right">
+
+        <div class="login-card">
+
+            <h2>Forgot Password</h2>
+
+            <p>Create your new password</p>
+
+            <form method="POST">
+
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter Email"
+                        required>
+                </div>
+
+                <div class="input-box password-box">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="newPassword"
+                        name="new_password"
+                        placeholder="New Password"
+                        required>
+
+                    <i class="fa-solid fa-eye toggle-password"
+                       id="toggleNewPassword"></i>
+
+                </div>
+
+                <div class="input-box password-box">
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        name="confirm_password"
+                        placeholder="Confirm Password"
+                        required>
+
+                    <i class="fa-solid fa-eye toggle-password"
+                       id="toggleConfirmPassword"></i>
+
+                </div>
+
+                <button
+                    type="submit"
+                    name="reset_password"
+                    class="login-btn">
+
+                    Reset Password
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+                <div class="register-link">
+
+                    <a href="login.php">
+                        ← Back to Login
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function togglePassword(inputId, iconId){
+
+    const input=document.getElementById(inputId);
+
+    const icon=document.getElementById(iconId);
+
+    icon.addEventListener("click",function(){
+
+        if(input.type==="password"){
+
+            input.type="text";
+
+            icon.classList.replace("fa-eye","fa-eye-slash");
+
+        }else{
+
+            input.type="password";
+
+            icon.classList.replace("fa-eye-slash","fa-eye");
+
+        }
+
+    });
+
+}
+
+togglePassword("newPassword","toggleNewPassword");
+
+togglePassword("confirmPassword","toggleConfirmPassword");
+
+</script>
 
 </body>
 </html>

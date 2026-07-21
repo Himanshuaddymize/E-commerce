@@ -1,0 +1,350 @@
+/* ===========================
+   ShopVerse Login UI
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#FFF7F2,#FFE9DB,#FFD8C2);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+}
+
+.login-container{
+
+    width:1200px;
+    max-width:95%;
+
+    min-height:650px;
+
+    display:flex;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+
+}
+
+.login-left{
+
+    width:50%;
+
+    color:white;
+
+    padding:80px 60px;
+
+    background:linear-gradient(160deg,#FF6B35,#FF8C42,#F97316);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.login-left h1{
+
+    font-size:48px;
+
+    margin-bottom:25px;
+
+}
+
+.login-left h2{
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+.login-left p{
+
+    font-size:18px;
+
+    line-height:32px;
+
+    opacity:.9;
+
+}
+
+.login-right{
+
+    width:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+   background:#FFFDFB;
+
+}
+
+.login-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:20px;
+
+box-shadow:0 20px 50px rgba(255,107,53,.18);
+
+}
+
+.login-card h2{
+
+    text-align:center;
+
+    font-size:34px;
+
+    color:#1E293B;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    margin:10px 0 35px;
+
+    color:#64748B;
+
+}
+/* ===========================
+   Form
+=========================== */
+
+.input-box{
+    width:100%;
+    display:flex;
+    align-items:center;
+    background:#F1F5F9;
+    border:2px solid transparent;
+    border-radius:12px;
+    padding:0 15px;
+    margin-bottom:18px;
+    transition:.3s;
+}
+
+.input-box:focus-within{
+border-color:#FF6B35;
+    background:#fff;
+}
+
+.input-box i{
+    color:#64748B;
+    font-size:18px;
+    margin-right:12px;
+}
+
+.input-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:16px 0;
+    font-size:16px;
+    color:#1E293B;
+}
+
+.input-box input::placeholder{
+    color:#94A3B8;
+}
+
+.login-links{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:25px;
+}
+
+.login-links a{
+    text-decoration:none;
+ color:#F97316;
+    font-size:14px;
+    font-weight:600;
+}
+
+.login-links a:hover{
+    text-decoration:underline;
+}
+
+.login-btn{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+   background:linear-gradient(135deg,#FF6B35,#F97316);
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:linear-gradient(135deg,#EA580C,#C2410C);
+    transform:translateY(-2px);
+    box-shadow:0 15px 30px rgba(255,107,53,.35);
+}
+.register-link{
+    margin-top:25px;
+    text-align:center;
+    color:#64748B;
+}
+
+.register-link a{
+  color:#F97316;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.register-link a:hover{
+    text-decoration:underline;
+}
+/* ===========================
+   Left Features
+=========================== */
+
+.features{
+
+    margin-top:45px;
+
+}
+
+.feature-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+    padding:15px 20px;
+
+    border-radius:14px;
+
+    margin-bottom:18px;
+
+    transition:.3s;
+
+}
+
+.feature-item:hover{
+
+    transform:translateX(10px);
+
+    background:rgba(255,255,255,.22);
+
+}
+
+.feature-item i{
+
+    font-size:22px;
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.20);
+
+}
+
+.feature-item span{
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+.login-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.password-box{
+    position:relative;
+}
+
+.toggle-password{
+
+    cursor:pointer;
+
+    color:#888;
+
+    transition:.3s;
+
+}
+
+.toggle-password:hover{
+
+    color:#F97316;
+
+}
+/* Login Options */
+
+.login-options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.remember-me{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#555;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.remember-me input{
+    width:16px;
+    height:16px;
+    accent-color:#F97316;
+}
+
+.login-options a{
+    color:#F97316;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.login-options a:hover{
+    text-decoration:underline;
+}
